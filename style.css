@@ -1,0 +1,18 @@
+body{
+        background-color: #fefae0;
+        font-family: Arial, sans-serif;
+}
+
+.alertbox {
+  background-color: #faedcd;
+  color: #d4a373;
+  border:10px dotted #d4a784;
+}
+.box {
+    background-color: #faedcd;
+  width: 50%;
+  border: 10px dotted #d4a784;
+  padding: 15px;
+  margin: 20px;
+
+}
